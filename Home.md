@@ -1,1 +1,1 @@
-Welcome to the magento-s3 wiki!
+Thai's S3 extension for Magento allows retailers to upload their catalogue and WYSIWYG media assets (such as images and videos) straight to Amazon S3.
