@@ -6,7 +6,8 @@ You need to run the `s3_config.php` shell script in order to register your S3 bu
 
     cd /path/to/magento/shell
 
-    php s3_config.php --access-key-id XXXXXXXX \
+    php s3_config.php \
+        --access-key-id XXXXXXXX \
         --secret-key XXXXXXXX \
         --bucket XXXXXXXX \
         --region XXXXXXXX
