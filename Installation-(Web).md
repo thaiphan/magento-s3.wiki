@@ -12,4 +12,16 @@ You will need to provide a valid AWS access key ID, a valid AWS secret access ke
 
 ## Step 2: Upload all pre-existing images to your S3 bucket
 
+**Note:** This built-in Magento feature is very unreliable. I recommend you use the [command line tools](https://github.com/thaiphan/magento-s3/wiki/Installation-(Command-Line)) instead to upload your images.
+
+After registering your S3 details, you need to now sync all your previously uploaded images to S3. This can be done by navigating to `System → Configuration → Advanced → System → Storage Configuration` for Media.
+
+Change the **Media Storage** field to **Amazon S3**.
+
+![](http://i.imgur.com/y3hLCDB.png)
+
+The **Synchronize** button will now be activated. You need to press the button and wait for the upload to complete (this might take a while).
+
 ## Step 3: Enable S3 integration for your Magento instance
+
+Once you have finished synching all your images to S3, press the **Save** button. You are now integrated with S3. Enjoy!
