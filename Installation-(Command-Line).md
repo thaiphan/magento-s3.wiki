@@ -1,6 +1,6 @@
 These are the recommended instructions on how to your Magento instance to sync images to S3 using my extension.
 
-Note: Please make sure to back up your media files before you run these instructions! You never know what might happen!
+**Note:** Please make sure to back up your media files before you run these instructions! You never know what might happen!
 
 ## Step 1: Configure Magento to use your S3 bucket
 
