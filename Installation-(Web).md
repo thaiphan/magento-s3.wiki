@@ -4,6 +4,10 @@ These are the instructions on how to set up my S3 extension using Magento's admi
 
 ## Step 1: Configure Magento to use your S3 bucket
 
+Your S3 bucket needs to first be registered by the extension. You can do this by navigating to `System → Configuration → Thai's Extensions → S3` in the Magento admin panel.
+
+![](http://i.imgur.com/dpqFuMF.png)
+
 ## Step 2: Upload all pre-existing images to your S3 bucket
 
 ## Step 3: Enable S3 integration for your Magento instance
