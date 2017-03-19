@@ -24,7 +24,7 @@ You need to run the `s3_export.php` shell script in order to upload all your pre
 
 You can also perform a dry run if you want to preview the results of this operation.
 
-php s3_export.php --dry-run
+    php s3_export.php --dry-run
 
 ## Step 3: Enable S3 integration for your Magento instance
 
