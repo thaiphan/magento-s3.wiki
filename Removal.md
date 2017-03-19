@@ -1,0 +1,1 @@
+These are instructions on how to remove this extension.
