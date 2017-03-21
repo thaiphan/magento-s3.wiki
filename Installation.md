@@ -2,6 +2,20 @@ These are the recommended instructions on how to your Magento instance to sync i
 
 **Note:** Please make sure to back up your media files before you run these instructions! You never know what might happen!
 
+# Installation
+
+You need to install this extension using either Composer or modman.
+
+## Composer (recommended)
+
+    composer require thaiphan/magento-s3
+
+## modman
+
+    modman clone https://github.com/thaiphan/magento-s3
+
+# Configuration
+
 ## Step 1: Configure Magento to use your S3 bucket
 
 You need to run the `s3_config.php` shell script in order to register your S3 bucket with Magento.
