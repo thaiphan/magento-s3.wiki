@@ -1,4 +1,35 @@
-You can now set up S3 integration via the command line (this is the recommended option) or via the admin panel.
+These are the recommended instructions on how to your Magento instance to sync images to S3 using my extension.
 
-* [Install via Command Line](https://github.com/thaiphan/magento-s3/wiki/Installation-(Command-Line)) (Recommended)
-* [Install via Web](https://github.com/thaiphan/magento-s3/wiki/Installation-(Web))
+**Note:** Please make sure to back up your media files before you run these instructions! You never know what might happen!
+
+## Step 1: Configure Magento to use your S3 bucket
+
+You need to run the `s3_config.php` shell script in order to register your S3 bucket with Magento.
+
+    cd /path/to/magento/shell
+
+    php s3_config.php \
+        --access-key-id XXXXXXXX \
+        --secret-key XXXXXXXX \
+        --bucket XXXXXXXX \
+        --region XXXXXXXX
+
+## Step 2: Upload all pre-existing images to your S3 bucket
+
+You need to run the `s3_export.php` shell script in order to upload all your pre-existing uploaded images, e.g. category images, product images, etc., to S3. This might take a while.
+
+    cd /path/to/magento/shell
+
+    php s3_export.php
+
+You can also perform a dry run if you want to preview the results of this operation.
+
+    php s3_export.php --dry-run
+
+## Step 3: Enable S3 integration for your Magento instance
+
+Once you have successfully uploaded all your images to S3, you can turn on the extension. Enjoy!
+
+    cd /path/to/magento/shell
+
+    php s3_enable.php --yes
