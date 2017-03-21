@@ -14,7 +14,7 @@ You can also perform a dry run if you want to preview the results of this operat
 
     php s3_import.php --dry-run
 
-## Step 3: Re-enable your local filesystem to use for your Magento instance's file backend storage
+## Step 2: Re-enable your local filesystem to use for your Magento instance's file backend storage
 
 Once you have successfully downloaded all your images from S3, you switch back to using the local filesystem. Enjoy!
 
