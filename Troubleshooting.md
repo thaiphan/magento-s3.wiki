@@ -1,4 +1,4 @@
-Here are some troubleshooting tips, you might want to consider if you're having problems with the extension.
+Here are some troubleshooting tips you might want to consider if you're having problems with the extension.
 
 ## Update web server configuration (Nginx)
 
