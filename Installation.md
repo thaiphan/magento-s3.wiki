@@ -10,7 +10,7 @@ You need to install this extension using either Composer or modman.
 
 ### Install and configure dependencies
 
-If you choose to install this extension using Composer, you will need to first install the Magento Composer installer.
+If you choose to install this extension using Composer, you will might need to first install the Magento Composer Installer. You can skip this step if you already have the Magento Composer Installer installed.
 
     composer require magento-hackathon/magento-composer-installer
 
