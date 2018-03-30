@@ -8,7 +8,7 @@ You need to install this extension using either Composer or modman.
 
 ## Composer (recommended)
 
-### Installing and configuring dependencies
+### Install and configure dependencies
 
 If you choose to install this extension using Composer, you will need to first install the Magento Composer installer.
 
@@ -16,7 +16,7 @@ If you choose to install this extension using Composer, you will need to first i
 
 You will be prompted to input the relative path to your Magento instance as part of this process.
 
-### Installing the extension using Composer
+### Install the extension using Composer
 
 Once you have installed the Magento Composer install, you can install the extension.
 
