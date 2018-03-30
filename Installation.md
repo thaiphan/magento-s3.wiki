@@ -8,11 +8,15 @@ You need to install this extension using either Composer or modman.
 
 ## Composer (recommended)
 
+### Installing and configuring dependencies
+
 If you choose to install this extension using Composer, you will need to first install the Magento Composer installer.
 
     composer require magento-hackathon/magento-composer-installer
 
 You will be prompted to input the relative path to your Magento instance as part of this process.
+
+### Installing the extension using Composer
 
 Once you have installed the Magento Composer install, you can install the extension.
 
