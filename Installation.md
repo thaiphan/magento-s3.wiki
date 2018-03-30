@@ -8,6 +8,14 @@ You need to install this extension using either Composer or modman.
 
 ## Composer (recommended)
 
+If you choose to install this extension using Composer, you will need to first install the Magento Composer installer.
+
+    composer require magento-hackathon/magento-composer-installer
+
+You will be prompted to input the relative path to your Magento instance as part of this process.
+
+Once you have installed the Magento Composer install, you can install the extension.
+
     composer require thaiphan/magento-s3
 
 ## modman
